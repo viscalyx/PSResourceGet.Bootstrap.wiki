@@ -1,6 +1,6 @@
 # Welcome to the PSResourceGet.Bootstrap wiki
 
-<sup>*PSResourceGet.Bootstrap v0.1.1-preview0001*</sup>
+<sup>*PSResourceGet.Bootstrap v0.1.1*</sup>
 
 This module tries to solve (in an opinionated way) how to get the module
 _Microsoft.PowerShell.PSResourceGet_ onto a system.
