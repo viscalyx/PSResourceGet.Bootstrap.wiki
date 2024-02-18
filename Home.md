@@ -1,6 +1,6 @@
 # Welcome to the PSResourceGet.Bootstrap wiki
 
-<sup>*PSResourceGet.Bootstrap v0.2.0-preview0001*</sup>
+<sup>*PSResourceGet.Bootstrap v0.2.0-preview0002*</sup>
 
 This module tries to solve (in an opinionated way) how to get the module
 _Microsoft.PowerShell.PSResourceGet_ onto a system.
@@ -47,7 +47,7 @@ This will bootstraps the _Microsoft.PowerShell.PSResourceGet_ module, saving
 it to the specified destination path `C:\Modules`.
 
 >[!TIP]
->The bootstrap script has the same parameter sets as the command [`Start-PSResourceGetBootstrap`](https://github.com/dsccommunity/SqlServerDsc/wiki/Start-PSResourceGetBootstrap).
+>The bootstrap script has the same parameter sets as the command [`Start-PSResourceGetBootstrap`](https://github.com/viscalyx/PSResourceGet.Bootstrap/wiki/Start-PSResourceGetBootstrap).
 
 ### Download the module from PowerShell Gallery
 

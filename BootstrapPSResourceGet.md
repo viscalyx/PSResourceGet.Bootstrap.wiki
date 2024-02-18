@@ -41,3 +41,4 @@ property **Reasons** will return empty values for the properties **Code**
 and **Phrase. The built-in property **PSDscRunAsCredential** does not work
 together with class-based resources that using advanced type like the parameter
 **Reasons** have.
+

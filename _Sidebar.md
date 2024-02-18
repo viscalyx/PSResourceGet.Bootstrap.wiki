@@ -1,6 +1,6 @@
 ﻿[Home](Home)
 
-### General
+### Class-based resources
 
 - [BootstrapPSResourceGet](BootstrapPSResourceGet)
 
